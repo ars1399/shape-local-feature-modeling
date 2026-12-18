@@ -2,6 +2,8 @@
 
 Scripts and data for modelling the role of shape and local features in object recognition and learning.
 
+Preprint can be found here: https://www.biorxiv.org/content/10.64898/2026.11.12.765986v1
+
 ## Repository contents
 
 - `ml/glint_extract_acts_v3.py`: extracts model activations from stimuli.
