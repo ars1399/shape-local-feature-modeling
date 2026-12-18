@@ -1,0 +1,14 @@
+name: glint-modeling
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pytorch-gpu
+  - torchvision
+  - timm
+  - numpy
+  - pillow
+  - natsort
+  - pandas
+  - scikit-learn
+  - scipy
