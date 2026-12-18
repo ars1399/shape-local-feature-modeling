@@ -4,6 +4,11 @@ Scripts and data for modelling the role of shape and local features in object re
 
 Preprint can be found here: https://www.biorxiv.org/content/10.64898/2026.11.12.765986v1
 
+License:
+All code related to the modeling is under the MIT license; however, stimuli used to train and test models were originally from Ecoset image set, and any use of them should follow its license (Mehrer et al., 2021). 
+
+J. Mehrer,C.J. Spoerer,E.C. Jones,N. Kriegeskorte, & T.C. Kietzmann,  An ecologically motivated image dataset for deep learning yields better models of human vision, Proc. Natl. Acad. Sci. U.S.A. 118 (8) e2011417118, https://doi.org/10.1073/pnas.2011417118 (2021).
+
 ## Repository contents
 
 - `ml/glint_extract_acts_v3.py`: extracts model activations from stimuli.
